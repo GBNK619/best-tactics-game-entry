@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltcinder Tactics — turn-based tactics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="hud">
+    <div class="hud-brand">⚔ SALTCINDER</div>
+    <div class="hud-stat"><span class="hud-num" id="hud-mission">1/4</span><span class="hud-label">MISSION</span></div>
+    <div class="hud-stat"><span class="hud-num" id="hud-turn">1</span><span class="hud-label">TURN</span></div>
+    <div class="hud-stat"><span class="hud-num teal" id="hud-heroes">5/5</span><span class="hud-label">HEROES ALIVE</span></div>
+    <div class="hud-stat"><span class="hud-num rust" id="hud-foes">6</span><span class="hud-label">FOES LEFT</span></div>
+    <div class="hud-stat"><span class="hud-num gold" id="hud-score">0</span><span class="hud-label">SCORE</span></div>
+    <div class="hud-seed" id="hud-seed">seed 7</div>
+  </header>
+
+  <div id="main">
+    <section id="left">
+      <div id="titlebar">
+        <h1 id="game-title">SALTCINDER <span>TACTICS</span></h1>
+        <div id="title-sub">5 heroes · 4 missions · 9 foe types · cover &amp; high ground on every grid</div>
+      </div>
+      <div id="turnstrip" aria-label="Turn order"></div>
+      <div id="boardwrap">
+        <canvas id="board" width="814" height="518"></canvas>
+        <div id="overlay" hidden></div>
+      </div>
+      <div id="legend"></div>
+    </section>
+
+    <aside id="side">
+      <div class="panel" id="objective-panel">
+        <div class="panel-title" id="objective-title">MISSION 1 — SALT SHORE LANDING</div>
+        <div id="objective-text"></div>
+        <div id="phase-line"></div>
+      </div>
+
+      <div class="panel" id="unit-panel">
+        <div id="unit-card"></div>
+      </div>
+
+      <div class="panel" id="forecast-panel">
+        <div class="panel-title">FORECAST</div>
+        <div id="forecast-body"></div>
+      </div>
+
+      <div id="buttons">
+        <button id="btn-confirm" type="button">✔ Confirm</button>
+        <button id="btn-dash" type="button">➤ Dash</button>
+        <button id="btn-end" type="button">End Turn ⏎</button>
+        <button id="btn-help" type="button">? Help</button>
+        <button id="btn-mute" type="button">♪ Sound</button>
+        <button id="btn-restart" type="button">↺ Restart</button>
+      </div>
+
+      <div class="panel" id="log-panel">
+        <div class="panel-title">COMBAT LOG</div>
+        <div id="log-body"></div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<script src="src/data.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
