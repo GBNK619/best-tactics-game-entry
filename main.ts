@@ -1,3 +1,11 @@
+// Saltcinder Tactics — a turn-based tactics game built for the make.fun
+// "best turn-based tactics game" bounty. Five heroes with distinct roles
+// fight across four missions against nine foe types on a grid battlefield
+// with terrain, cover, movement range, and action points. This entrypoint
+// copies the game/ and screenshots/ folders into the output directory and
+// writes dossier.json via vendor/makefun-game.ts, describing the title,
+// tagline, deterministic screenshot poses (?shot=start|play|return|end&seed=7),
+// and how to play. It runs offline with no external assets.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
